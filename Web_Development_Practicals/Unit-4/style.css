@@ -1,0 +1,21 @@
+body {
+  font-family: Arial;
+  background-color: mistyrose;
+  text-align: center;
+}
+input {
+  margin-top: 5px;
+  padding: 5px;
+}
+button {
+  padding: 8px 12px;
+  margin: 3px;
+}
+h1 {
+  color: maroon;
+}
+button {
+  background-color: maroon;
+  color: white;
+  border: none;
+}

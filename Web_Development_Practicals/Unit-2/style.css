@@ -1,0 +1,25 @@
+body {
+  font-family: Arial;
+  background-color: mistyrose;
+}
+h1 {
+  color: maroon;
+}
+input, select {
+  margin-top: 5px;
+  padding: 5px;
+}
+.check input {
+  margin-right: 5px;
+}
+button {
+  padding: 5px 15px;
+}
+button {
+  background-color: maroon;
+  color: white;
+  border: none;
+}
+button[type="reset"] {
+  background-color: red;
+}

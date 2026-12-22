@@ -1,0 +1,38 @@
+body {
+  font-family: Arial;
+  background-color: mistyrose;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 300px;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: white;
+  border: 2px solid maroon;
+}
+.card:hover {
+  background-color: pink;
+}
+img {
+  width: 150px;
+}
+h1 {
+  color: maroon;
+  font-size: 22px;
+}
+.info {
+  text-align: center;
+}
+@media (max-width: 400px) {
+  .card {
+    width: 80%;
+  }
+}
+button {
+  background-color: maroon;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+}
